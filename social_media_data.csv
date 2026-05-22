@@ -1,0 +1,501 @@
+Date,Platform,Content_Format,Theme,Day_of_Week,Post_Hour,Reach,Likes,Shares,Comments,Watch_Time_Min,Engagement_Rate,New_Followers
+2023-04-25,Instagram,Reel/Short,Q&A Session,Tuesday,9,5410,640,155,145,1.5,17.38,27
+2023-09-16,Instagram,Reel/Short,Behind the Scenes,Tuesday,21,2525,83,30,50,6.77,6.46,6
+2023-03-23,Facebook,Static Image,Guest Interview,Sunday,18,6484,459,67,186,0.0,10.98,14
+2023-06-26,Instagram,Long Video,Solo Episode Highlight,Wednesday,21,18539,1144,120,275,1.94,8.3,23
+2023-11-18,Instagram,Story,Q&A Session,Sunday,21,2250,306,39,16,0.0,16.04,10
+2023-04-30,YouTube,Static Image,Solo Episode Highlight,Sunday,8,2250,170,46,57,0.0,12.13,10
+2023-12-16,Twitter,Carousel,Q&A Session,Saturday,8,19832,2044,217,444,0.0,13.64,12
+2023-06-16,LinkedIn,Static Image,Behind the Scenes,Saturday,7,7486,430,45,81,0.0,7.43,8
+2023-12-02,YouTube,Story,Episode Teaser,Tuesday,19,1697,131,62,25,0.0,12.85,14
+2023-10-27,YouTube,Text Post,Q&A Session,Saturday,18,5716,787,108,46,0.0,16.46,49
+2023-01-25,Facebook,Long Video,Solo Episode Highlight,Sunday,8,1709,82,18,35,7.36,7.9,11
+2023-01-06,Facebook,Long Video,Q&A Session,Friday,8,1704,190,40,16,7.87,14.44,11
+2023-05-15,LinkedIn,Carousel,Industry News,Monday,20,3985,483,90,19,0.0,14.86,30
+2023-07-11,Facebook,Story,Behind the Scenes,Tuesday,9,300,28,9,5,0.0,14.0,7
+2023-07-05,Twitter,Long Video,Guest Interview,Monday,13,376,22,5,6,1.41,8.78,20
+2023-12-04,Instagram,Story,Tips & Tricks,Tuesday,19,1518,218,16,25,0.0,17.06,34
+2023-06-09,YouTube,Story,Behind the Scenes,Saturday,18,884,132,24,12,0.0,19.0,34
+2023-06-23,Instagram,Carousel,Behind the Scenes,Monday,7,4346,437,56,35,0.0,12.15,8
+2023-06-19,Instagram,Carousel,Solo Episode Highlight,Monday,8,1002,91,14,15,0.0,11.98,22
+2023-08-31,Facebook,Story,Industry News,Tuesday,18,547,28,4,7,0.0,7.13,11
+2023-12-01,LinkedIn,Text Post,Guest Interview,Saturday,8,17305,645,527,422,0.0,9.21,7
+2023-08-05,YouTube,Carousel,Industry News,Tuesday,9,2273,144,31,63,0.0,10.47,16
+2023-10-04,Facebook,Reel/Short,Guest Interview,Saturday,7,3232,472,120,83,2.41,20.88,35
+2023-07-14,YouTube,Long Video,Guest Interview,Tuesday,7,539,79,7,12,5.73,18.18,28
+2023-04-08,Facebook,Text Post,Industry News,Tuesday,13,1551,87,10,35,0.0,8.51,5
+2023-09-02,Twitter,Reel/Short,Guest Interview,Friday,20,3405,477,80,12,6.34,16.71,43
+2023-05-01,Instagram,Story,Solo Episode Highlight,Saturday,18,749,33,27,6,0.0,8.81,17
+2023-10-26,Facebook,Reel/Short,Fan Spotlight,Saturday,21,4678,433,176,36,8.74,13.79,15
+2023-06-11,LinkedIn,Carousel,Q&A Session,Thursday,8,1449,45,38,25,0.0,7.45,5
+2023-06-28,Facebook,Carousel,Q&A Session,Tuesday,8,2100,284,37,13,0.0,15.9,41
+2023-10-11,Twitter,Story,Guest Interview,Saturday,13,1448,205,12,38,0.0,17.61,20
+2023-05-25,Instagram,Text Post,Tips & Tricks,Wednesday,21,27521,1521,467,584,0.0,9.35,24
+2023-01-27,Facebook,Long Video,Q&A Session,Sunday,8,2933,311,99,9,4.34,14.29,11
+2023-12-28,Twitter,Carousel,Industry News,Friday,18,837,81,7,23,0.0,13.26,29
+2023-07-09,YouTube,Story,Guest Interview,Sunday,21,7998,770,160,25,0.0,11.94,16
+2023-05-08,Instagram,Static Image,Behind the Scenes,Saturday,8,688,49,16,18,0.0,12.06,35
+2023-04-01,YouTube,Carousel,Tips & Tricks,Sunday,18,3830,126,117,43,0.0,7.47,21
+2023-12-26,YouTube,Static Image,Tips & Tricks,Sunday,8,283,21,1,4,0.0,9.19,9
+2023-04-27,LinkedIn,Static Image,Q&A Session,Sunday,12,605,19,7,6,0.0,5.29,14
+2023-10-02,Twitter,Static Image,Fan Spotlight,Saturday,17,3775,538,34,110,0.0,18.07,17
+2023-08-11,Twitter,Reel/Short,Solo Episode Highlight,Friday,17,7231,849,115,137,6.38,15.23,22
+2023-12-29,Facebook,Carousel,Q&A Session,Monday,18,3661,110,136,62,0.0,8.41,19
+2023-12-07,YouTube,Static Image,Fan Spotlight,Monday,17,2594,271,73,14,0.0,13.8,37
+2023-07-26,Facebook,Static Image,Fan Spotlight,Wednesday,13,2076,200,24,42,0.0,12.81,18
+2023-10-08,YouTube,Story,Q&A Session,Thursday,7,505,33,6,12,0.0,10.1,20
+2023-12-12,Twitter,Long Video,Industry News,Thursday,12,1256,114,41,36,8.96,15.21,32
+2023-05-01,Twitter,Story,Episode Teaser,Monday,13,1715,97,20,4,0.0,7.06,7
+2023-08-01,LinkedIn,Story,Solo Episode Highlight,Thursday,21,10599,565,311,167,0.0,9.84,10
+2023-04-01,Instagram,Reel/Short,Fan Spotlight,Tuesday,20,4502,386,110,124,1.9,13.77,11
+2023-08-15,LinkedIn,Text Post,Episode Teaser,Sunday,21,359,45,13,5,0.0,17.55,48
+2023-05-13,LinkedIn,Carousel,Industry News,Thursday,12,4397,575,64,104,0.0,16.9,28
+2023-05-27,YouTube,Static Image,Industry News,Monday,12,1877,117,30,32,0.0,9.54,8
+2023-04-20,YouTube,Long Video,Tips & Tricks,Saturday,8,1323,105,21,19,1.22,10.96,28
+2023-10-22,LinkedIn,Story,Guest Interview,Sunday,18,6210,541,235,64,0.0,13.53,19
+2023-04-23,LinkedIn,Story,Behind the Scenes,Thursday,13,10272,845,61,117,0.0,9.96,21
+2023-08-28,LinkedIn,Text Post,Tips & Tricks,Sunday,9,9113,1345,215,249,0.0,19.85,39
+2023-08-25,Instagram,Reel/Short,Fan Spotlight,Tuesday,9,1088,39,19,8,4.26,6.07,14
+2023-02-11,LinkedIn,Static Image,Fan Spotlight,Wednesday,19,2056,66,49,61,0.0,8.56,11
+2023-01-16,Instagram,Text Post,Guest Interview,Sunday,12,4436,239,25,27,0.0,6.56,5
+2023-12-25,Instagram,Story,Behind the Scenes,Thursday,13,9610,1172,104,182,0.0,15.17,35
+2023-10-24,Instagram,Carousel,Q&A Session,Monday,7,1677,237,42,45,0.0,19.32,27
+2023-12-23,YouTube,Reel/Short,Behind the Scenes,Monday,13,2385,314,62,12,11.81,16.27,39
+2023-07-09,Twitter,Story,Fan Spotlight,Saturday,8,790,71,13,20,0.0,13.16,33
+2023-08-24,Instagram,Long Video,Episode Teaser,Saturday,9,709,58,21,20,3.61,13.96,35
+2023-10-31,Facebook,Long Video,Industry News,Thursday,13,7903,542,107,222,3.71,11.02,17
+2023-01-15,LinkedIn,Story,Fan Spotlight,Wednesday,19,15176,2004,172,120,0.0,15.13,37
+2023-01-06,Twitter,Static Image,Q&A Session,Friday,20,2734,393,21,60,0.0,17.34,29
+2023-12-31,YouTube,Text Post,Industry News,Saturday,19,9939,832,55,101,0.0,9.94,15
+2023-10-11,YouTube,Static Image,Episode Teaser,Thursday,20,4600,327,183,80,0.0,12.83,17
+2023-04-29,LinkedIn,Static Image,Q&A Session,Wednesday,8,1374,160,22,31,0.0,15.5,44
+2023-09-05,YouTube,Carousel,Behind the Scenes,Saturday,13,4599,537,180,76,0.0,17.24,20
+2023-07-04,Instagram,Carousel,Q&A Session,Tuesday,9,18875,1250,562,104,0.0,10.15,6
+2023-03-06,Instagram,Story,Q&A Session,Saturday,19,2855,120,15,28,0.0,5.71,9
+2023-09-02,Twitter,Carousel,Guest Interview,Wednesday,8,19488,2507,370,79,0.0,15.17,31
+2023-10-16,Instagram,Carousel,Tips & Tricks,Sunday,13,128,5,1,2,0.0,6.25,9
+2023-09-25,Facebook,Story,Behind the Scenes,Sunday,18,7992,671,163,208,0.0,13.04,38
+2023-02-20,Twitter,Story,Guest Interview,Friday,12,3309,347,47,14,0.0,12.33,13
+2023-07-29,Facebook,Reel/Short,Tips & Tricks,Monday,19,2082,234,44,6,3.81,13.64,16
+2023-11-17,LinkedIn,Reel/Short,Behind the Scenes,Wednesday,21,3327,363,125,46,6.76,16.05,34
+2023-03-26,Twitter,Carousel,Solo Episode Highlight,Monday,13,274,27,9,7,0.0,15.69,25
+2023-07-26,LinkedIn,Text Post,Q&A Session,Saturday,13,2290,206,51,9,0.0,11.62,6
+2023-05-09,LinkedIn,Text Post,Episode Teaser,Friday,7,4575,187,176,116,0.0,10.47,20
+2023-01-21,Instagram,Text Post,Q&A Session,Friday,9,17561,1518,488,485,0.0,14.18,13
+2023-08-29,Facebook,Long Video,Industry News,Monday,17,1600,126,25,7,2.35,9.88,15
+2023-10-09,LinkedIn,Static Image,Fan Spotlight,Sunday,7,1129,95,18,12,0.0,11.07,32
+2023-10-05,LinkedIn,Story,Guest Interview,Saturday,19,1632,129,18,19,0.0,10.17,24
+2023-10-09,LinkedIn,Reel/Short,Behind the Scenes,Wednesday,9,8941,1263,181,192,1.9,18.3,53
+2023-10-10,Facebook,Carousel,Tips & Tricks,Wednesday,7,4422,425,36,131,0.0,13.39,37
+2023-05-30,LinkedIn,Reel/Short,Tips & Tricks,Thursday,20,1578,180,30,24,5.93,14.83,24
+2023-09-18,YouTube,Long Video,Behind the Scenes,Friday,9,5518,737,80,133,5.27,17.22,48
+2023-06-02,Facebook,Static Image,Guest Interview,Wednesday,21,3349,333,94,87,0.0,15.35,24
+2023-10-06,LinkedIn,Static Image,Episode Teaser,Friday,18,9531,806,154,69,0.0,10.8,24
+2023-07-30,Facebook,Long Video,Behind the Scenes,Sunday,7,1283,87,27,35,4.88,11.61,34
+2023-09-15,YouTube,Long Video,Guest Interview,Tuesday,21,2011,140,17,51,1.65,10.34,28
+2023-12-02,Instagram,Text Post,Tips & Tricks,Thursday,9,1862,72,60,17,0.0,8.0,16
+2023-06-18,LinkedIn,Text Post,Solo Episode Highlight,Sunday,20,514,38,8,11,0.0,11.09,26
+2023-11-20,Facebook,Reel/Short,Solo Episode Highlight,Tuesday,13,4252,636,132,60,1.63,19.47,40
+2023-06-03,Instagram,Long Video,Tips & Tricks,Saturday,7,4077,144,133,41,4.81,7.8,6
+2023-03-31,Facebook,Long Video,Tips & Tricks,Tuesday,8,2999,309,55,63,6.22,14.24,27
+2023-05-11,YouTube,Long Video,Q&A Session,Thursday,7,2249,310,47,22,6.79,16.85,11
+2023-08-06,Twitter,Story,Q&A Session,Saturday,13,545,46,8,16,0.0,12.84,33
+2023-07-03,Instagram,Carousel,Fan Spotlight,Friday,21,1799,117,53,4,0.0,9.67,24
+2023-12-18,LinkedIn,Static Image,Guest Interview,Friday,7,1975,275,61,50,0.0,19.54,53
+2023-11-22,YouTube,Story,Episode Teaser,Tuesday,12,1138,118,32,25,0.0,15.38,33
+2023-11-27,YouTube,Text Post,Solo Episode Highlight,Saturday,7,2456,164,50,44,0.0,10.5,24
+2023-08-01,Instagram,Static Image,Episode Teaser,Saturday,9,4840,261,157,128,0.0,11.28,15
+2023-09-04,Facebook,Static Image,Tips & Tricks,Wednesday,13,28664,3427,483,149,0.0,14.16,41
+2023-10-13,YouTube,Carousel,Fan Spotlight,Sunday,17,3675,150,69,34,0.0,6.88,5
+2023-07-15,Twitter,Text Post,Q&A Session,Friday,17,4060,174,53,10,0.0,5.84,15
+2023-02-02,Facebook,Static Image,Behind the Scenes,Saturday,19,2726,379,42,36,0.0,16.76,14
+2023-02-19,Instagram,Static Image,Industry News,Monday,12,298,40,2,4,0.0,15.44,33
+2023-12-02,Facebook,Long Video,Tips & Tricks,Thursday,8,2887,375,76,81,3.72,18.43,41
+2023-07-05,YouTube,Long Video,Industry News,Tuesday,8,3204,473,57,87,7.92,19.26,12
+2023-08-21,Twitter,Carousel,Solo Episode Highlight,Sunday,8,57290,6275,1573,1072,0.0,15.57,8
+2023-10-17,Twitter,Carousel,Tips & Tricks,Sunday,12,2366,90,75,18,0.0,7.73,8
+2023-11-02,YouTube,Static Image,Tips & Tricks,Sunday,7,4280,270,168,126,0.0,13.18,24
+2023-01-08,YouTube,Reel/Short,Guest Interview,Tuesday,17,2859,356,38,31,2.5,14.87,9
+2023-02-02,LinkedIn,Story,Solo Episode Highlight,Saturday,19,733,61,12,13,0.0,11.73,19
+2023-12-04,YouTube,Story,Guest Interview,Saturday,20,11747,777,323,33,0.0,9.65,28
+2023-12-31,LinkedIn,Long Video,Solo Episode Highlight,Thursday,19,7349,285,57,139,1.26,6.55,7
+2023-11-02,Facebook,Story,Episode Teaser,Thursday,20,7702,503,174,108,0.0,10.19,25
+2023-08-20,Instagram,Text Post,Behind the Scenes,Thursday,12,1000,79,33,13,0.0,12.5,29
+2023-05-11,Twitter,Long Video,Episode Teaser,Saturday,17,16048,2317,466,245,1.55,18.87,13
+2023-03-08,LinkedIn,Reel/Short,Episode Teaser,Sunday,20,554,20,21,9,8.21,9.03,13
+2023-11-04,LinkedIn,Text Post,Guest Interview,Wednesday,13,6028,435,152,47,0.0,10.52,22
+2023-10-12,YouTube,Reel/Short,Episode Teaser,Sunday,17,41297,1808,609,344,5.43,6.69,12
+2023-12-03,Facebook,Story,Guest Interview,Friday,13,908,30,13,21,0.0,7.05,19
+2023-03-15,Twitter,Reel/Short,Tips & Tricks,Sunday,21,1510,164,11,34,11.68,13.84,10
+2023-08-21,Facebook,Carousel,Fan Spotlight,Thursday,17,3359,164,53,37,0.0,7.56,21
+2023-03-22,Facebook,Reel/Short,Guest Interview,Tuesday,21,1629,58,12,23,5.38,5.71,11
+2023-09-20,LinkedIn,Static Image,Behind the Scenes,Sunday,8,463,33,4,9,0.0,9.94,19
+2023-04-23,Facebook,Text Post,Q&A Session,Monday,18,3236,479,22,24,0.0,16.22,46
+2023-03-03,YouTube,Static Image,Q&A Session,Wednesday,7,833,74,16,4,0.0,11.28,20
+2023-07-23,YouTube,Story,Episode Teaser,Monday,7,5262,433,110,21,0.0,10.72,13
+2023-11-24,LinkedIn,Story,Fan Spotlight,Saturday,18,988,63,18,28,0.0,11.03,10
+2023-08-12,Facebook,Long Video,Episode Teaser,Monday,8,19147,1133,490,319,5.05,10.14,12
+2023-03-28,Twitter,Carousel,Episode Teaser,Sunday,8,1164,106,10,18,0.0,11.51,31
+2023-02-22,Twitter,Static Image,Tips & Tricks,Tuesday,9,2025,122,22,12,0.0,7.7,18
+2023-10-16,Instagram,Carousel,Industry News,Thursday,21,7912,663,295,140,0.0,13.88,28
+2023-08-14,Facebook,Static Image,Episode Teaser,Tuesday,8,680,58,18,16,0.0,13.53,26
+2023-08-25,Twitter,Story,Solo Episode Highlight,Wednesday,19,3916,135,70,39,0.0,6.23,13
+2023-10-25,Instagram,Story,Fan Spotlight,Thursday,20,14307,2067,441,45,0.0,17.84,49
+2023-11-06,Facebook,Text Post,Behind the Scenes,Wednesday,19,433,39,16,6,0.0,14.09,35
+2023-11-27,Twitter,Text Post,Solo Episode Highlight,Friday,9,3720,129,110,110,0.0,9.38,16
+2023-05-25,Facebook,Carousel,Episode Teaser,Wednesday,18,4071,321,68,76,0.0,11.42,28
+2023-10-13,Twitter,Reel/Short,Episode Teaser,Monday,18,7617,488,231,155,10.92,11.47,30
+2023-06-08,Twitter,Reel/Short,Tips & Tricks,Wednesday,18,675,30,20,2,6.93,7.7,16
+2023-12-10,Twitter,Carousel,Solo Episode Highlight,Saturday,18,611,55,3,6,0.0,10.47,30
+2023-03-12,Twitter,Long Video,Behind the Scenes,Tuesday,9,5576,218,192,26,9.37,7.82,20
+2023-11-13,Facebook,Reel/Short,Episode Teaser,Sunday,9,4257,432,44,30,8.47,11.89,24
+2023-07-30,YouTube,Text Post,Industry News,Monday,17,4026,447,53,58,0.0,13.86,16
+2023-08-29,LinkedIn,Carousel,Behind the Scenes,Wednesday,12,4517,334,172,133,0.0,14.15,23
+2023-04-13,Twitter,Long Video,Fan Spotlight,Tuesday,21,1318,61,18,26,10.55,7.97,15
+2023-02-12,Instagram,Text Post,Solo Episode Highlight,Wednesday,9,3939,247,144,24,0.0,10.54,16
+2023-08-01,YouTube,Long Video,Episode Teaser,Monday,7,4237,328,76,54,1.44,10.81,11
+2023-03-16,Twitter,Reel/Short,Episode Teaser,Sunday,9,1264,43,46,19,10.06,8.54,20
+2023-01-10,LinkedIn,Long Video,Guest Interview,Monday,13,27971,1562,286,792,7.5,9.44,14
+2023-01-25,Twitter,Carousel,Q&A Session,Monday,12,5263,423,172,77,0.0,12.77,9
+2023-09-21,LinkedIn,Story,Guest Interview,Saturday,21,713,42,7,9,0.0,8.13,16
+2023-12-07,YouTube,Story,Fan Spotlight,Tuesday,8,6554,608,115,188,0.0,13.9,25
+2023-08-29,Facebook,Story,Guest Interview,Thursday,7,925,98,36,8,0.0,15.35,8
+2023-12-03,Instagram,Static Image,Behind the Scenes,Saturday,8,7665,939,235,86,0.0,16.44,10
+2023-12-17,Facebook,Static Image,Tips & Tricks,Sunday,19,11971,1768,260,85,0.0,17.65,14
+2023-01-23,LinkedIn,Reel/Short,Q&A Session,Tuesday,12,1113,151,17,11,5.08,16.08,40
+2023-11-28,LinkedIn,Static Image,Guest Interview,Sunday,12,9471,609,333,31,0.0,10.27,21
+2023-07-24,Twitter,Reel/Short,Episode Teaser,Thursday,19,4891,671,90,143,6.21,18.48,32
+2023-08-06,Facebook,Static Image,Solo Episode Highlight,Saturday,8,7994,652,318,56,0.0,12.83,15
+2023-06-01,Instagram,Reel/Short,Episode Teaser,Saturday,13,29031,2424,874,193,5.6,12.03,19
+2023-11-24,Twitter,Story,Fan Spotlight,Wednesday,7,2220,86,60,27,0.0,7.79,19
+2023-11-08,YouTube,Reel/Short,Tips & Tricks,Sunday,19,1206,41,8,28,4.71,6.38,9
+2023-08-19,Facebook,Reel/Short,Tips & Tricks,Saturday,17,1025,76,32,18,6.59,12.29,18
+2023-04-06,Twitter,Carousel,Solo Episode Highlight,Monday,19,1119,103,41,5,0.0,13.32,32
+2023-09-09,LinkedIn,Carousel,Q&A Session,Saturday,12,2717,121,94,39,0.0,9.35,25
+2023-06-27,LinkedIn,Reel/Short,Episode Teaser,Saturday,8,4488,430,68,46,2.31,12.12,27
+2023-04-13,YouTube,Static Image,Behind the Scenes,Monday,9,4154,242,92,50,0.0,9.24,17
+2023-02-14,LinkedIn,Story,Tips & Tricks,Friday,8,8043,539,321,177,0.0,12.89,23
+2023-06-12,LinkedIn,Story,Solo Episode Highlight,Tuesday,8,3027,254,87,35,0.0,12.42,33
+2023-03-08,Facebook,Text Post,Tips & Tricks,Sunday,18,17055,1540,603,431,0.0,15.09,27
+2023-12-30,Twitter,Carousel,Tips & Tricks,Wednesday,12,2169,155,82,58,0.0,13.6,35
+2023-11-17,Twitter,Carousel,Q&A Session,Tuesday,13,77979,8088,644,1555,0.0,13.19,26
+2023-11-16,Facebook,Carousel,Tips & Tricks,Saturday,21,6315,445,235,19,0.0,11.07,29
+2023-04-18,Instagram,Reel/Short,Q&A Session,Saturday,21,1065,85,29,16,7.71,12.21,14
+2023-12-17,Twitter,Long Video,Behind the Scenes,Sunday,18,824,54,6,3,5.56,7.65,13
+2023-06-13,YouTube,Static Image,Tips & Tricks,Wednesday,17,5318,781,50,65,0.0,16.85,32
+2023-05-17,Twitter,Carousel,Industry News,Monday,19,2279,136,19,23,0.0,7.81,11
+2023-03-23,Facebook,Long Video,Behind the Scenes,Sunday,17,7021,997,212,51,2.33,17.95,53
+2023-01-12,LinkedIn,Long Video,Q&A Session,Thursday,8,5259,754,119,152,2.97,19.49,26
+2023-12-01,Instagram,Static Image,Industry News,Friday,19,2731,175,14,13,0.0,7.4,6
+2023-07-26,Twitter,Text Post,Episode Teaser,Sunday,17,1079,38,7,19,0.0,5.93,8
+2023-08-19,Twitter,Reel/Short,Fan Spotlight,Friday,20,484,30,19,10,1.87,12.19,35
+2023-07-07,LinkedIn,Static Image,Episode Teaser,Friday,9,1744,93,39,27,0.0,9.12,5
+2023-08-31,YouTube,Text Post,Episode Teaser,Sunday,20,8330,706,218,136,0.0,12.73,16
+2023-11-12,Facebook,Static Image,Tips & Tricks,Thursday,13,3854,390,87,62,0.0,13.99,24
+2023-01-09,Facebook,Static Image,Industry News,Sunday,17,668,46,5,9,0.0,8.98,11
+2023-12-02,Instagram,Story,Industry News,Wednesday,21,3669,364,110,67,0.0,14.75,13
+2023-12-15,Facebook,Long Video,Tips & Tricks,Sunday,12,4733,159,180,24,0.72,7.67,9
+2023-09-14,YouTube,Long Video,Behind the Scenes,Thursday,21,1032,144,36,23,1.22,19.67,16
+2023-09-02,YouTube,Story,Episode Teaser,Saturday,20,3584,269,137,53,0.0,12.81,23
+2023-09-05,Facebook,Static Image,Q&A Session,Friday,12,3196,463,47,33,0.0,16.99,48
+2023-12-27,Twitter,Static Image,Behind the Scenes,Saturday,19,756,51,13,21,0.0,11.24,27
+2023-12-13,Twitter,Static Image,Solo Episode Highlight,Friday,20,4579,346,179,114,0.0,13.96,40
+2023-02-10,YouTube,Static Image,Guest Interview,Wednesday,17,5842,823,163,133,0.0,19.15,19
+2023-02-25,Facebook,Static Image,Q&A Session,Tuesday,21,10934,1300,146,37,0.0,13.56,37
+2023-02-21,YouTube,Text Post,Behind the Scenes,Monday,18,10557,735,227,222,0.0,11.22,9
+2023-09-01,Facebook,Carousel,Fan Spotlight,Saturday,19,570,61,17,5,0.0,14.56,17
+2023-01-20,Instagram,Reel/Short,Behind the Scenes,Friday,9,967,77,33,27,0.92,14.17,36
+2023-01-05,LinkedIn,Carousel,Q&A Session,Monday,13,5530,542,48,163,0.0,13.62,16
+2023-09-16,Facebook,Story,Industry News,Tuesday,19,5522,346,183,62,0.0,10.7,24
+2023-06-22,Twitter,Text Post,Tips & Tricks,Monday,13,5530,542,174,38,0.0,13.63,35
+2023-07-25,LinkedIn,Long Video,Episode Teaser,Monday,8,303542,15836,3011,3357,3.35,7.31,8
+2023-06-04,YouTube,Long Video,Q&A Session,Wednesday,21,5913,690,31,120,8.47,14.22,9
+2023-07-27,Instagram,Long Video,Q&A Session,Tuesday,20,11645,1639,420,274,8.44,20.03,41
+2023-03-10,Twitter,Static Image,Behind the Scenes,Tuesday,19,9365,453,291,177,0.0,9.83,15
+2023-05-07,Facebook,Long Video,Behind the Scenes,Sunday,21,6513,877,51,94,8.59,15.69,10
+2023-10-08,Facebook,Reel/Short,Guest Interview,Sunday,20,2041,110,48,13,10.33,8.38,13
+2023-09-19,YouTube,Text Post,Industry News,Monday,19,7411,941,154,121,0.0,16.41,26
+2023-06-07,Instagram,Story,Industry News,Saturday,7,1179,91,39,26,0.0,13.23,25
+2023-02-02,Instagram,Long Video,Episode Teaser,Saturday,20,2243,334,84,8,11.24,18.99,11
+2023-11-25,LinkedIn,Carousel,Tips & Tricks,Sunday,18,1664,124,60,24,0.0,12.5,34
+2023-12-05,LinkedIn,Long Video,Solo Episode Highlight,Saturday,20,3288,151,115,17,11.92,8.61,12
+2023-01-02,YouTube,Text Post,Behind the Scenes,Sunday,7,47934,7066,1016,1061,0.0,19.07,29
+2023-06-27,LinkedIn,Carousel,Behind the Scenes,Thursday,9,317,19,11,7,0.0,11.67,9
+2023-04-16,LinkedIn,Story,Guest Interview,Tuesday,8,6792,285,41,127,0.0,6.67,15
+2023-08-13,Instagram,Carousel,Guest Interview,Thursday,12,430,40,13,10,0.0,14.65,12
+2023-11-03,Twitter,Carousel,Episode Teaser,Friday,17,1692,98,60,50,0.0,12.29,22
+2023-10-13,LinkedIn,Static Image,Q&A Session,Monday,21,11011,1492,406,215,0.0,19.19,30
+2023-12-10,LinkedIn,Reel/Short,Episode Teaser,Saturday,18,3219,400,52,43,2.22,15.38,22
+2023-04-26,Facebook,Long Video,Behind the Scenes,Sunday,13,817,108,8,12,1.16,15.67,24
+2023-05-05,LinkedIn,Story,Tips & Tricks,Thursday,13,1263,68,34,35,0.0,10.85,28
+2023-05-18,Instagram,Story,Behind the Scenes,Monday,18,6737,746,175,178,0.0,16.31,15
+2023-04-17,Facebook,Text Post,Behind the Scenes,Thursday,17,1240,82,45,9,0.0,10.97,10
+2023-12-23,Instagram,Text Post,Industry News,Tuesday,21,3865,442,72,33,0.0,14.15,18
+2023-11-29,Twitter,Long Video,Industry News,Friday,17,3148,210,55,84,5.86,11.09,27
+2023-06-10,LinkedIn,Static Image,Behind the Scenes,Wednesday,18,1363,48,48,31,0.0,9.32,5
+2023-03-20,Facebook,Story,Fan Spotlight,Wednesday,12,39055,2717,714,989,0.0,11.32,19
+2023-11-25,Twitter,Static Image,Industry News,Saturday,19,6378,544,195,75,0.0,12.76,10
+2023-11-25,Facebook,Long Video,Tips & Tricks,Friday,7,262,24,9,1,9.91,12.98,8
+2023-11-19,Instagram,Long Video,Tips & Tricks,Sunday,12,3728,142,38,30,5.74,5.63,3
+2023-01-04,Facebook,Long Video,Industry News,Monday,20,1347,129,7,22,3.66,11.73,34
+2023-04-02,Instagram,Story,Fan Spotlight,Sunday,8,8290,1161,193,72,0.0,17.2,35
+2023-07-23,Twitter,Static Image,Q&A Session,Sunday,8,1151,86,22,20,0.0,11.12,33
+2023-11-29,YouTube,Static Image,Solo Episode Highlight,Saturday,7,2597,107,47,45,0.0,7.66,4
+2023-09-13,Instagram,Text Post,Tips & Tricks,Monday,18,5464,586,90,160,0.0,15.3,44
+2023-12-21,Facebook,Reel/Short,Behind the Scenes,Tuesday,21,8424,733,55,34,11.14,9.76,26
+2023-06-11,Facebook,Text Post,Guest Interview,Tuesday,7,706,102,18,16,0.0,19.26,43
+2023-10-16,LinkedIn,Reel/Short,Q&A Session,Tuesday,12,1995,195,69,41,6.72,15.29,22
+2023-06-27,YouTube,Text Post,Solo Episode Highlight,Friday,7,1685,70,22,6,0.0,5.82,11
+2023-06-17,Facebook,Story,Fan Spotlight,Sunday,7,1361,144,44,19,0.0,15.21,16
+2023-12-15,Facebook,Long Video,Fan Spotlight,Tuesday,21,24798,2709,198,479,9.68,13.65,31
+2023-12-31,Instagram,Static Image,Tips & Tricks,Thursday,9,4846,575,77,24,0.0,13.95,7
+2023-05-19,Twitter,Long Video,Episode Teaser,Sunday,8,656,30,7,9,6.88,7.01,10
+2023-02-17,Instagram,Reel/Short,Episode Teaser,Friday,21,8968,912,146,114,3.86,13.07,19
+2023-09-24,Instagram,Text Post,Behind the Scenes,Friday,9,38047,4270,415,362,0.0,13.27,15
+2023-05-22,YouTube,Reel/Short,Tips & Tricks,Thursday,18,10290,678,333,124,11.36,11.03,25
+2023-02-24,LinkedIn,Story,Behind the Scenes,Thursday,9,481,32,18,5,0.0,11.43,23
+2023-11-30,Twitter,Long Video,Episode Teaser,Thursday,21,1667,77,27,47,2.81,9.06,11
+2023-12-22,LinkedIn,Static Image,Q&A Session,Saturday,19,13633,1992,441,151,0.0,18.95,22
+2023-04-13,LinkedIn,Static Image,Solo Episode Highlight,Friday,21,1275,190,14,29,0.0,18.27,10
+2023-05-30,LinkedIn,Text Post,Behind the Scenes,Thursday,8,5077,651,166,68,0.0,17.43,30
+2023-03-20,Twitter,Carousel,Q&A Session,Saturday,18,7551,941,57,224,0.0,16.18,27
+2023-01-19,LinkedIn,Story,Fan Spotlight,Friday,17,980,111,32,18,0.0,16.43,45
+2023-11-28,Instagram,Carousel,Episode Teaser,Tuesday,21,2775,98,109,58,0.0,9.55,14
+2023-02-20,Twitter,Long Video,Solo Episode Highlight,Monday,13,60,3,1,1,8.41,8.33,8
+2023-12-14,Twitter,Long Video,Industry News,Sunday,21,871,98,8,26,6.05,15.15,18
+2023-06-09,Instagram,Reel/Short,Tips & Tricks,Wednesday,17,2201,186,26,34,5.98,11.18,17
+2023-01-23,LinkedIn,Static Image,Solo Episode Highlight,Wednesday,8,666,21,11,3,0.0,5.26,13
+2023-03-23,YouTube,Story,Tips & Tricks,Friday,17,21139,2054,814,179,0.0,14.41,21
+2023-01-15,YouTube,Carousel,Fan Spotlight,Thursday,21,535,72,11,7,0.0,16.82,8
+2023-12-27,YouTube,Carousel,Q&A Session,Sunday,8,1758,174,57,29,0.0,14.79,20
+2023-12-10,YouTube,Long Video,Solo Episode Highlight,Wednesday,19,3487,325,95,65,7.53,13.91,27
+2023-03-30,Twitter,Static Image,Industry News,Friday,13,16806,2356,431,349,0.0,18.66,23
+2023-07-11,YouTube,Static Image,Solo Episode Highlight,Tuesday,9,532,48,10,3,0.0,11.47,16
+2023-03-27,YouTube,Long Video,Tips & Tricks,Friday,19,12037,778,139,307,7.62,10.17,27
+2023-07-16,Instagram,Long Video,Tips & Tricks,Tuesday,20,3017,273,67,63,5.28,13.36,34
+2023-01-16,LinkedIn,Carousel,Solo Episode Highlight,Friday,12,917,59,13,15,0.0,9.49,8
+2023-09-19,LinkedIn,Story,Industry News,Friday,8,5190,512,74,89,0.0,13.01,38
+2023-04-22,Facebook,Reel/Short,Industry News,Friday,18,3785,160,128,87,3.92,9.91,29
+2023-02-14,LinkedIn,Static Image,Episode Teaser,Sunday,19,1450,194,13,35,0.0,16.69,17
+2023-12-30,Facebook,Text Post,Episode Teaser,Sunday,21,3241,343,35,19,0.0,12.25,12
+2023-05-24,YouTube,Reel/Short,Episode Teaser,Friday,21,1877,177,30,40,3.83,13.16,15
+2023-07-30,Facebook,Text Post,Solo Episode Highlight,Tuesday,7,3415,509,120,18,0.0,18.95,50
+2023-05-07,YouTube,Carousel,Episode Teaser,Sunday,18,6598,585,166,62,0.0,12.32,18
+2023-09-21,LinkedIn,Reel/Short,Solo Episode Highlight,Thursday,13,19994,2266,713,294,6.11,16.37,32
+2023-12-07,Instagram,Text Post,Industry News,Saturday,17,674,88,22,8,0.0,17.51,51
+2023-05-26,YouTube,Long Video,Q&A Session,Wednesday,17,38547,3688,368,997,9.57,13.11,35
+2023-08-24,Instagram,Reel/Short,Solo Episode Highlight,Saturday,7,286,12,10,4,0.51,9.09,26
+2023-06-04,YouTube,Text Post,Tips & Tricks,Saturday,9,2484,335,88,11,0.0,17.47,24
+2023-07-22,Instagram,Static Image,Tips & Tricks,Monday,13,6038,707,189,84,0.0,16.23,11
+2023-02-09,Instagram,Reel/Short,Behind the Scenes,Thursday,9,4176,422,96,60,0.59,13.84,18
+2023-02-06,Instagram,Long Video,Tips & Tricks,Thursday,12,1411,107,43,6,4.1,11.06,29
+2023-12-13,YouTube,Long Video,Tips & Tricks,Saturday,9,2322,88,57,44,2.39,8.14,11
+2023-11-12,YouTube,Text Post,Tips & Tricks,Thursday,19,1649,219,13,7,0.0,14.49,34
+2023-08-08,Facebook,Text Post,Fan Spotlight,Wednesday,17,1469,183,20,29,0.0,15.79,17
+2023-12-20,Facebook,Story,Q&A Session,Sunday,7,8262,1088,231,86,0.0,17.01,30
+2023-11-27,Facebook,Carousel,Fan Spotlight,Wednesday,7,4575,567,149,39,0.0,16.5,24
+2023-01-07,YouTube,Long Video,Solo Episode Highlight,Friday,17,1297,184,12,33,7.04,17.66,24
+2023-10-28,YouTube,Long Video,Solo Episode Highlight,Monday,8,8773,277,110,244,11.41,7.19,10
+2023-12-26,Twitter,Text Post,Fan Spotlight,Thursday,18,4310,171,102,82,0.0,8.24,9
+2023-03-21,Twitter,Reel/Short,Behind the Scenes,Sunday,20,7906,547,201,184,7.97,11.79,24
+2023-05-03,Twitter,Text Post,Fan Spotlight,Saturday,7,6345,376,237,33,0.0,10.18,20
+2023-01-07,Instagram,Static Image,Tips & Tricks,Monday,9,1102,125,11,31,0.0,15.15,27
+2023-05-18,Twitter,Carousel,Episode Teaser,Tuesday,8,1522,186,9,37,0.0,15.24,17
+2023-08-22,Instagram,Static Image,Solo Episode Highlight,Thursday,20,7308,535,164,130,0.0,11.34,16
+2023-09-18,Twitter,Reel/Short,Solo Episode Highlight,Tuesday,7,6200,218,218,54,5.93,7.9,11
+2023-12-02,YouTube,Carousel,Guest Interview,Friday,18,2907,165,39,80,0.0,9.77,12
+2023-09-15,Instagram,Story,Episode Teaser,Monday,7,3431,176,113,101,0.0,11.37,32
+2023-06-09,Instagram,Long Video,Q&A Session,Sunday,17,13810,557,289,170,3.85,7.36,18
+2023-10-30,Facebook,Carousel,Industry News,Wednesday,19,1465,219,47,32,0.0,20.34,37
+2023-01-13,YouTube,Carousel,Guest Interview,Thursday,12,5747,545,156,123,0.0,14.34,7
+2023-06-07,Twitter,Reel/Short,Fan Spotlight,Sunday,8,2338,127,92,32,11.55,10.74,31
+2023-01-23,YouTube,Text Post,Q&A Session,Monday,12,2295,315,53,49,0.0,18.17,26
+2023-03-10,Instagram,Story,Solo Episode Highlight,Friday,18,11142,434,277,157,0.0,7.79,22
+2023-06-11,YouTube,Static Image,Q&A Session,Sunday,18,8026,915,246,87,0.0,15.55,18
+2023-10-27,Instagram,Carousel,Tips & Tricks,Sunday,8,7912,384,85,119,0.0,7.43,11
+2023-06-07,Facebook,Static Image,Behind the Scenes,Thursday,19,14279,882,131,91,0.0,7.73,17
+2023-06-17,Facebook,Reel/Short,Behind the Scenes,Sunday,9,3057,125,41,36,6.4,6.61,14
+2023-08-20,Twitter,Carousel,Guest Interview,Thursday,20,6757,809,92,100,0.0,14.81,37
+2023-04-24,YouTube,Reel/Short,Guest Interview,Monday,9,2054,110,39,43,11.28,9.35,6
+2023-02-03,Facebook,Static Image,Solo Episode Highlight,Monday,12,4398,608,90,24,0.0,16.42,45
+2023-01-26,Twitter,Reel/Short,Guest Interview,Thursday,9,2549,359,51,56,6.21,18.28,26
+2023-04-06,LinkedIn,Carousel,Episode Teaser,Tuesday,13,3348,212,120,9,0.0,10.19,20
+2023-07-30,YouTube,Text Post,Q&A Session,Thursday,20,6088,532,49,77,0.0,10.81,16
+2023-07-03,Facebook,Carousel,Guest Interview,Thursday,19,1116,106,24,30,0.0,14.34,25
+2023-06-13,LinkedIn,Static Image,Tips & Tricks,Monday,21,36712,2066,1334,873,0.0,11.64,7
+2023-10-27,LinkedIn,Story,Episode Teaser,Sunday,12,891,130,7,18,0.0,17.4,20
+2023-03-30,Instagram,Carousel,Fan Spotlight,Wednesday,9,694,40,11,15,0.0,9.51,13
+2023-10-16,Facebook,Reel/Short,Episode Teaser,Friday,9,11964,1167,138,354,10.64,13.87,24
+2023-02-16,Twitter,Carousel,Industry News,Monday,7,7707,446,97,129,0.0,8.72,4
+2023-04-01,Facebook,Carousel,Tips & Tricks,Wednesday,17,6304,234,64,136,0.0,6.88,5
+2023-07-11,Instagram,Story,Episode Teaser,Monday,18,6336,635,106,69,0.0,12.78,37
+2023-06-12,LinkedIn,Text Post,Industry News,Saturday,9,2937,337,72,79,0.0,16.62,33
+2023-06-07,Twitter,Carousel,Tips & Tricks,Thursday,13,1015,45,30,28,0.0,10.15,29
+2023-11-05,LinkedIn,Story,Guest Interview,Tuesday,17,3264,458,126,26,0.0,18.69,35
+2023-02-09,LinkedIn,Carousel,Episode Teaser,Saturday,12,1322,94,21,26,0.0,10.67,31
+2023-04-18,Twitter,Long Video,Guest Interview,Wednesday,12,9606,1087,165,230,8.78,15.43,9
+2023-07-31,LinkedIn,Text Post,Fan Spotlight,Tuesday,19,2498,339,43,31,0.0,16.53,42
+2023-08-20,Facebook,Text Post,Behind the Scenes,Tuesday,8,1106,139,6,2,0.0,13.29,15
+2023-07-12,Instagram,Reel/Short,Episode Teaser,Tuesday,9,2027,238,48,55,1.57,16.82,33
+2023-12-01,Facebook,Long Video,Guest Interview,Thursday,9,4892,503,98,17,4.31,12.63,37
+2023-05-25,LinkedIn,Text Post,Q&A Session,Saturday,13,1515,88,10,27,0.0,8.25,21
+2023-08-07,YouTube,Reel/Short,Episode Teaser,Monday,8,1111,72,31,20,2.8,11.07,6
+2023-08-31,YouTube,Text Post,Q&A Session,Monday,8,3993,267,75,62,0.0,10.12,21
+2023-07-09,Instagram,Text Post,Fan Spotlight,Tuesday,18,3999,297,82,37,0.0,10.4,17
+2023-12-23,YouTube,Static Image,Guest Interview,Tuesday,8,1622,65,27,27,0.0,7.34,21
+2023-07-18,Facebook,Carousel,Guest Interview,Sunday,20,1693,135,40,44,0.0,12.94,21
+2023-07-22,YouTube,Long Video,Q&A Session,Monday,7,3938,355,143,96,8.29,15.08,30
+2023-04-19,Instagram,Long Video,Tips & Tricks,Tuesday,12,524,23,10,15,5.51,9.16,27
+2023-02-04,YouTube,Story,Q&A Session,Wednesday,8,550,42,10,6,0.0,10.55,12
+2023-08-01,LinkedIn,Reel/Short,Fan Spotlight,Monday,9,1258,60,32,29,11.31,9.62,27
+2023-10-02,Facebook,Reel/Short,Q&A Session,Sunday,17,2307,312,32,46,7.08,16.91,28
+2023-11-13,YouTube,Static Image,Fan Spotlight,Tuesday,21,4328,483,82,56,0.0,14.35,38
+2023-07-10,YouTube,Reel/Short,Industry News,Wednesday,7,17508,1235,573,187,10.19,11.39,30
+2023-08-15,Instagram,Carousel,Tips & Tricks,Wednesday,17,8343,520,163,167,0.0,10.19,9
+2023-09-22,YouTube,Long Video,Industry News,Sunday,17,2460,316,56,15,4.08,15.73,27
+2023-04-09,YouTube,Story,Guest Interview,Tuesday,12,2913,379,40,43,0.0,15.86,44
+2023-08-26,YouTube,Static Image,Episode Teaser,Sunday,20,895,69,33,18,0.0,13.41,14
+2023-08-31,LinkedIn,Story,Industry News,Tuesday,21,2915,280,49,74,0.0,13.83,15
+2023-01-26,Instagram,Static Image,Guest Interview,Thursday,9,2108,279,68,16,0.0,17.22,18
+2023-11-30,YouTube,Text Post,Behind the Scenes,Wednesday,18,4390,402,154,127,0.0,15.56,34
+2023-01-05,LinkedIn,Carousel,Tips & Tricks,Friday,12,1104,66,36,11,0.0,10.24,29
+2023-06-28,Twitter,Long Video,Fan Spotlight,Sunday,19,5559,334,118,116,9.98,10.22,15
+2023-11-28,Instagram,Reel/Short,Episode Teaser,Friday,21,18756,1933,289,94,1.23,12.35,36
+2023-12-31,Twitter,Static Image,Q&A Session,Saturday,13,2616,137,60,22,0.0,8.37,5
+2023-03-13,Facebook,Long Video,Episode Teaser,Saturday,7,4827,524,192,44,5.31,15.74,23
+2023-04-24,Instagram,Story,Behind the Scenes,Wednesday,20,6823,727,147,193,0.0,15.64,21
+2023-02-19,Twitter,Carousel,Tips & Tricks,Wednesday,19,1841,83,25,45,0.0,8.31,20
+2023-02-15,YouTube,Text Post,Episode Teaser,Saturday,12,3900,283,121,41,0.0,11.41,28
+2023-05-31,Twitter,Static Image,Q&A Session,Friday,19,3026,399,64,79,0.0,17.91,35
+2023-09-14,Facebook,Reel/Short,Industry News,Tuesday,8,3351,449,61,34,1.12,16.23,42
+2023-10-19,YouTube,Carousel,Episode Teaser,Thursday,19,1178,55,41,8,0.0,8.83,6
+2023-11-21,Twitter,Text Post,Tips & Tricks,Wednesday,7,3069,93,44,71,0.0,6.78,6
+2023-11-11,YouTube,Long Video,Solo Episode Highlight,Tuesday,18,5418,574,103,157,4.91,15.39,9
+2023-06-14,YouTube,Text Post,Episode Teaser,Monday,20,17006,899,487,332,0.0,10.1,11
+2023-07-16,Twitter,Static Image,Tips & Tricks,Monday,20,9425,948,102,236,0.0,13.64,16
+2023-12-18,Twitter,Long Video,Episode Teaser,Thursday,9,39490,2808,1443,476,2.67,11.97,34
+2023-03-09,LinkedIn,Reel/Short,Behind the Scenes,Tuesday,12,1186,140,30,7,4.72,14.92,31
+2023-10-01,Instagram,Long Video,Q&A Session,Sunday,21,8491,304,338,174,8.02,9.61,5
+2023-03-05,Instagram,Long Video,Industry News,Thursday,20,3714,224,109,28,8.39,9.72,5
+2023-09-24,LinkedIn,Text Post,Solo Episode Highlight,Saturday,13,41264,4321,1218,566,0.0,14.79,40
+2023-02-28,Facebook,Text Post,Solo Episode Highlight,Wednesday,8,1130,101,29,26,0.0,13.81,35
+2023-03-24,YouTube,Static Image,Fan Spotlight,Wednesday,7,1088,104,40,23,0.0,15.35,26
+2023-02-15,YouTube,Reel/Short,Guest Interview,Saturday,8,1452,189,41,8,1.54,16.39,29
+2023-06-01,Instagram,Static Image,Behind the Scenes,Thursday,13,233,19,1,1,0.0,9.01,5
+2023-03-01,Twitter,Static Image,Episode Teaser,Thursday,8,1586,209,57,3,0.0,16.96,14
+2023-11-15,YouTube,Static Image,Episode Teaser,Thursday,13,1198,162,9,29,0.0,16.69,15
+2023-07-17,LinkedIn,Long Video,Industry News,Wednesday,19,3570,449,98,86,1.8,17.73,39
+2023-10-30,Instagram,Carousel,Solo Episode Highlight,Thursday,19,4492,567,129,31,0.0,16.18,23
+2023-12-17,Twitter,Story,Guest Interview,Sunday,9,28322,2491,625,760,0.0,13.69,21
+2023-12-27,Instagram,Static Image,Episode Teaser,Monday,20,9325,1138,234,166,0.0,16.49,48
+2023-12-05,Twitter,Story,Solo Episode Highlight,Thursday,12,1491,130,42,29,0.0,13.48,11
+2023-11-26,Facebook,Story,Guest Interview,Monday,9,1014,91,21,16,0.0,12.62,11
+2023-05-23,LinkedIn,Static Image,Behind the Scenes,Wednesday,7,5379,488,130,67,0.0,12.73,32
+2023-10-21,Instagram,Long Video,Industry News,Sunday,19,611,24,13,6,11.78,7.04,16
+2023-01-19,Instagram,Reel/Short,Fan Spotlight,Thursday,20,26842,2573,910,648,11.58,15.39,32
+2023-12-10,Facebook,Story,Behind the Scenes,Saturday,19,12275,1768,217,43,0.0,16.52,17
+2023-12-03,LinkedIn,Static Image,Industry News,Saturday,17,1697,196,15,39,0.0,14.73,15
+2023-09-25,Twitter,Static Image,Q&A Session,Friday,17,381,43,2,2,0.0,12.34,10
+2023-04-11,LinkedIn,Reel/Short,Q&A Session,Friday,12,15133,673,527,121,9.98,8.73,8
+2023-11-21,Twitter,Reel/Short,Fan Spotlight,Monday,21,2598,116,94,38,7.28,9.55,16
+2023-08-10,LinkedIn,Reel/Short,Guest Interview,Friday,21,13165,1157,300,365,2.54,13.84,26
+2023-11-04,YouTube,Reel/Short,Fan Spotlight,Saturday,21,439,59,9,5,11.76,16.63,46
+2023-05-31,YouTube,Static Image,Fan Spotlight,Wednesday,19,1452,183,14,27,0.0,15.43,41
+2023-10-11,Facebook,Static Image,Episode Teaser,Saturday,12,2999,162,80,30,0.0,9.07,12
+2023-10-05,YouTube,Text Post,Tips & Tricks,Friday,17,3153,363,99,55,0.0,16.4,32
+2023-08-05,LinkedIn,Text Post,Q&A Session,Sunday,7,1737,161,10,10,0.0,10.42,22
+2023-12-16,YouTube,Static Image,Tips & Tricks,Wednesday,13,6294,299,45,150,0.0,7.85,7
+2023-08-20,Facebook,Reel/Short,Episode Teaser,Sunday,8,827,85,23,14,3.08,14.75,31
+2023-12-07,LinkedIn,Carousel,Q&A Session,Saturday,7,2512,354,46,72,0.0,18.79,55
+2023-05-09,Twitter,Story,Guest Interview,Monday,12,3443,359,111,90,0.0,16.26,41
+2023-04-10,Twitter,Story,Behind the Scenes,Sunday,13,5526,463,217,22,0.0,12.7,36
+2023-08-08,Facebook,Reel/Short,Fan Spotlight,Monday,13,7001,677,66,128,3.43,12.44,16
+2023-11-02,YouTube,Reel/Short,Tips & Tricks,Wednesday,7,773,94,20,19,3.96,17.21,42
+2023-12-29,Facebook,Static Image,Solo Episode Highlight,Sunday,17,472,43,18,7,0.0,14.41,35
+2023-06-28,YouTube,Long Video,Fan Spotlight,Monday,12,13810,1878,389,155,3.88,17.54,50
+2023-11-29,Facebook,Story,Industry News,Friday,7,4441,194,75,38,0.0,6.91,14
+2023-06-14,Facebook,Carousel,Guest Interview,Saturday,18,1214,169,46,15,0.0,18.95,35
+2023-09-18,Twitter,Reel/Short,Episode Teaser,Friday,19,19175,1695,294,388,4.18,12.4,8
+2023-02-03,Instagram,Carousel,Guest Interview,Saturday,12,3424,378,109,89,0.0,16.82,26
+2023-02-06,Instagram,Carousel,Fan Spotlight,Saturday,9,12272,403,369,37,0.0,6.59,4
+2023-04-27,YouTube,Static Image,Solo Episode Highlight,Friday,13,3232,255,67,43,0.0,11.29,14
+2023-01-04,LinkedIn,Text Post,Solo Episode Highlight,Friday,21,35344,1328,1099,115,0.0,7.19,18
+2023-12-18,Twitter,Story,Solo Episode Highlight,Wednesday,13,24499,2518,363,684,0.0,14.55,21
+2023-04-23,Instagram,Long Video,Tips & Tricks,Friday,9,2211,264,72,57,3.89,17.77,37
+2023-10-11,Twitter,Text Post,Episode Teaser,Monday,20,9565,449,61,172,0.0,7.13,10
+2023-06-26,Facebook,Reel/Short,Q&A Session,Tuesday,12,6466,514,178,105,2.35,12.33,12
+2023-12-10,Twitter,Carousel,Solo Episode Highlight,Tuesday,21,15403,2037,536,432,0.0,19.51,58
+2023-12-10,LinkedIn,Text Post,Solo Episode Highlight,Wednesday,8,936,56,11,17,0.0,8.97,25
+2023-05-26,Twitter,Carousel,Behind the Scenes,Monday,21,6790,260,79,105,0.0,6.54,8
+2023-10-18,Twitter,Text Post,Tips & Tricks,Friday,17,10615,1347,409,71,0.0,17.21,22
+2023-07-04,YouTube,Text Post,Fan Spotlight,Wednesday,9,361,40,5,5,0.0,13.85,22
+2023-11-27,Twitter,Long Video,Solo Episode Highlight,Tuesday,21,720,28,10,18,10.75,7.78,7
+2023-09-17,Instagram,Text Post,Solo Episode Highlight,Monday,7,257,32,6,6,0.0,17.12,17
+2023-10-04,Instagram,Story,Q&A Session,Friday,19,2157,233,22,28,0.0,13.12,35
+2023-08-26,Facebook,Text Post,Q&A Session,Tuesday,20,7051,643,133,113,0.0,12.61,27
+2023-09-21,Facebook,Text Post,Tips & Tricks,Sunday,9,18084,1510,203,516,0.0,12.33,26
+2023-01-21,YouTube,Text Post,Industry News,Wednesday,12,3258,395,42,30,0.0,14.33,15
+2023-08-29,YouTube,Story,Episode Teaser,Thursday,19,21043,2857,134,424,0.0,16.23,12
+2023-05-15,Facebook,Text Post,Q&A Session,Sunday,21,568,54,6,11,0.0,12.5,17
+2023-04-25,Instagram,Story,Q&A Session,Thursday,20,386,30,12,4,0.0,11.92,29
+2023-03-26,Facebook,Reel/Short,Tips & Tricks,Thursday,12,2788,109,76,22,2.65,7.42,10
+2023-06-19,Instagram,Text Post,Behind the Scenes,Thursday,8,4726,414,102,37,0.0,11.7,10
+2023-03-07,LinkedIn,Reel/Short,Behind the Scenes,Monday,21,2866,289,27,46,10.74,12.63,10
+2023-07-27,YouTube,Static Image,Tips & Tricks,Friday,21,249,36,6,6,0.0,19.28,44
+2023-11-07,Twitter,Reel/Short,Behind the Scenes,Thursday,19,2678,359,29,67,7.41,16.99,42
+2023-12-18,YouTube,Story,Q&A Session,Tuesday,17,623,87,16,2,0.0,16.85,24
+2023-09-25,YouTube,Reel/Short,Guest Interview,Tuesday,20,6658,746,225,126,2.54,16.48,45
+2023-09-04,Facebook,Reel/Short,Solo Episode Highlight,Monday,9,4628,639,110,9,11.28,16.38,35
+2023-01-23,LinkedIn,Story,Fan Spotlight,Wednesday,20,965,78,36,14,0.0,13.26,32
+2023-03-10,Twitter,Story,Solo Episode Highlight,Thursday,13,1608,140,21,41,0.0,12.56,15
+2023-01-03,Facebook,Long Video,Q&A Session,Tuesday,7,836,83,7,1,8.03,10.89,24
+2023-03-21,Twitter,Long Video,Episode Teaser,Monday,18,2764,299,38,71,5.37,14.76,20
+2023-04-15,Twitter,Text Post,Fan Spotlight,Sunday,18,9378,902,229,65,0.0,12.75,24
+2023-06-26,LinkedIn,Static Image,Q&A Session,Friday,18,913,108,31,18,0.0,17.2,40
+2023-04-20,LinkedIn,Text Post,Tips & Tricks,Monday,20,5458,426,91,95,0.0,11.21,25
+2023-01-03,Instagram,Carousel,Fan Spotlight,Saturday,8,1577,203,33,29,0.0,16.8,12
+2023-11-08,Twitter,Carousel,Episode Teaser,Monday,7,1151,134,43,15,0.0,16.68,35
+2023-03-31,Twitter,Text Post,Guest Interview,Sunday,19,2621,216,31,53,0.0,11.45,28
+2023-11-03,Twitter,Carousel,Guest Interview,Sunday,20,860,79,11,5,0.0,11.05,6
+2023-02-14,YouTube,Text Post,Guest Interview,Tuesday,13,1533,189,26,20,0.0,15.33,30
+2023-10-09,Facebook,Reel/Short,Solo Episode Highlight,Monday,13,708,82,17,12,4.5,15.68,39
+2023-07-26,YouTube,Story,Behind the Scenes,Thursday,21,31497,962,350,509,0.0,5.78,10
+2023-09-20,Facebook,Static Image,Episode Teaser,Monday,13,3109,420,104,56,0.0,18.66,41
+2023-05-05,LinkedIn,Story,Industry News,Sunday,17,1287,187,27,19,0.0,18.1,35
+2023-02-04,Instagram,Long Video,Solo Episode Highlight,Wednesday,18,3853,408,153,80,3.14,16.64,21
+2023-05-15,Twitter,Story,Guest Interview,Saturday,12,2605,167,49,59,0.0,10.56,14
+2023-07-01,Facebook,Carousel,Industry News,Wednesday,12,2286,313,32,65,0.0,17.94,39
+2023-05-04,YouTube,Long Video,Behind the Scenes,Tuesday,13,6229,341,75,56,7.61,7.58,6
+2023-12-06,Instagram,Reel/Short,Solo Episode Highlight,Saturday,19,7398,766,234,126,0.99,15.22,25
+2023-05-21,Facebook,Static Image,Industry News,Friday,19,1577,81,50,25,0.0,9.89,14
+2023-08-05,Facebook,Carousel,Guest Interview,Friday,19,1493,213,9,17,0.0,16.01,42
+2023-09-23,YouTube,Long Video,Solo Episode Highlight,Saturday,19,2142,145,11,44,4.86,9.34,7
+2023-10-08,Twitter,Story,Q&A Session,Tuesday,13,188,10,4,3,0.0,9.04,12
+2023-12-25,LinkedIn,Long Video,Behind the Scenes,Thursday,17,483,35,9,7,7.07,10.56,31
+2023-05-01,YouTube,Reel/Short,Q&A Session,Sunday,20,15371,1258,281,93,11.53,10.62,9
+2023-03-10,Instagram,Carousel,Fan Spotlight,Thursday,20,21460,2018,344,335,0.0,12.57,14
+2023-12-20,Facebook,Reel/Short,Fan Spotlight,Monday,9,2210,82,73,33,7.74,8.51,13
+2023-10-14,Twitter,Static Image,Episode Teaser,Wednesday,20,5954,844,83,15,0.0,15.82,12
+2023-05-26,Facebook,Carousel,Tips & Tricks,Sunday,17,4330,298,99,102,0.0,11.52,18
+2023-11-20,Instagram,Long Video,Q&A Session,Thursday,9,119929,16093,3288,3357,5.35,18.96,38
+2023-06-25,LinkedIn,Reel/Short,Solo Episode Highlight,Tuesday,12,11424,772,318,250,7.46,11.73,17
+2023-03-27,LinkedIn,Static Image,Industry News,Thursday,9,2556,338,23,21,0.0,14.95,16
+2023-02-22,Instagram,Carousel,Tips & Tricks,Thursday,8,947,35,33,16,0.0,8.87,5
+2023-05-15,LinkedIn,Story,Solo Episode Highlight,Monday,21,433,21,12,11,0.0,10.16,12
+2023-11-17,YouTube,Text Post,Q&A Session,Thursday,9,3805,174,130,10,0.0,8.25,17
+2023-10-04,Twitter,Long Video,Industry News,Sunday,13,1202,115,11,34,6.7,13.31,26
+2023-11-24,LinkedIn,Text Post,Fan Spotlight,Friday,20,540,36,9,9,0.0,10.0,25
+2023-05-14,LinkedIn,Static Image,Episode Teaser,Thursday,9,1372,91,6,34,0.0,9.55,25
+2023-01-05,Twitter,Static Image,Industry News,Friday,19,814,116,17,1,0.0,16.46,25
+2023-01-04,Twitter,Story,Behind the Scenes,Sunday,20,22574,1689,438,399,0.0,11.19,16
+2023-07-13,YouTube,Text Post,Fan Spotlight,Sunday,12,8586,528,169,74,0.0,8.98,21
+2023-11-29,Facebook,Text Post,Q&A Session,Wednesday,20,2952,375,57,76,0.0,17.21,16
+2023-08-20,Twitter,Reel/Short,Industry News,Friday,13,17604,2007,391,193,2.25,14.72,43
+2023-05-18,Instagram,Carousel,Solo Episode Highlight,Wednesday,9,3270,378,99,27,0.0,15.41,13
+2023-06-09,LinkedIn,Carousel,Episode Teaser,Thursday,19,1060,158,22,25,0.0,19.34,25
+2023-07-20,YouTube,Reel/Short,Q&A Session,Sunday,8,18541,1764,210,502,3.38,13.35,19
+2023-08-15,Instagram,Reel/Short,Behind the Scenes,Thursday,12,5691,674,35,84,9.37,13.93,25
+2023-06-09,YouTube,Long Video,Fan Spotlight,Saturday,17,858,42,26,19,6.82,10.14,8
+2023-07-04,LinkedIn,Text Post,Q&A Session,Tuesday,7,2372,316,29,12,0.0,15.05,31
+2023-05-22,Twitter,Reel/Short,Tips & Tricks,Sunday,21,1042,46,33,2,0.98,7.77,19
+2023-02-15,LinkedIn,Text Post,Tips & Tricks,Wednesday,12,567,27,4,10,0.0,7.23,20
